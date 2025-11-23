@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+<div class="container w-full">
+    <h1>(Prediction Result)</h1>
+
+    {% if error %}
+       
+        <div>
+            <span>{{ error }}</span>
+        </div>
+    
+    {% elif prediction %}
+       
+        <div>
+            <p>{{ prediction }}
+            </p>
+            <p>{{ confidence }}</p>
+        </div>
+
+    {% else %}
+       
+        <div>
+            <p>
+              UNABLE TO PREDICT
+            </p>
+        </div>
+    {% endif %}
+
+   
+    <a href="/" >
+        NEW PREDICTION
+    </a>
+</div>
+</body>
+</html>
